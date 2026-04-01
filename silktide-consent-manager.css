@@ -408,8 +408,8 @@
   font-weight: 500;
   color: var(--backgroundColor);
   position: absolute;
-  top: 15px;
-  right: 15px;
+  top: 7px;
+  right: 8px;
   transition: right 150ms ease-out, opacity 150ms ease-out;
 }
 
